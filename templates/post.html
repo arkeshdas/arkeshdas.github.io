@@ -22,6 +22,12 @@
 
   {{ media.render_media(post.media|default([]), "after_summary", site_root) }}
 
+  {% if post.related_video_url %}
+  <div class="feature-actions">
+    {% include "sections/related_video_link.html" %}
+  </div>
+  {% endif %}
+
   {% if post.content %}
   <div class="article-content post-content">{{ post.content | safe }}</div>
   {% else %}

@@ -31,7 +31,7 @@ def check_blog_posts() -> list[str]:
             continue
 
         keys = set(load_yaml(path))
-        missing = sorted(template_keys - keys)
+        missing = sorted(template_keys - keys - {"related_video_url"})
         extra = sorted(keys - template_keys)
         if missing:
             errors.append(f"{path.relative_to(ROOT)} is missing template key(s): {', '.join(missing)}")

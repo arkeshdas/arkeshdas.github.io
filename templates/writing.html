@@ -34,6 +34,7 @@
         {{ media.render_media(post.media|default([]), "card", site_root, "writing-media") }}
 
         <div class="writing-links">
+          {% include "sections/related_video_link.html" %}
           <a href="{{ site_root }}{{ post.permalink }}" class="btn btn-secondary">
             {% if post.has_original_post and post.original_post_url %}Read More{% else %}Read Essay{% endif %}
           </a>
