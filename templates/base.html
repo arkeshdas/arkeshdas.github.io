@@ -161,7 +161,8 @@
   {% if show_hero %}
   <script>
     (() => {
-      document.querySelectorAll("[data-headshot-carousel]").forEach((carousel) => {
+      document.querySelectorAll("[data-headshot-carousel], [data-video-carousel]").forEach((carousel) => {
+        const autoAdvance = carousel.hasAttribute("data-headshot-carousel");
         const autoAdvanceMs = 4000;
         const slides = Array.from(carousel.querySelectorAll("[data-headshot-slide]"));
         const dots = Array.from(carousel.querySelectorAll("[data-headshot-dot]"));
@@ -178,6 +179,11 @@
             const isActive = slideIndex === activeIndex;
             slide.classList.toggle("is-active", isActive);
             slide.setAttribute("aria-hidden", String(!isActive));
+            if (slide.dataset.videoSrc) {
+              slide.inert = !isActive;
+              if (isActive && !slide.hasAttribute("src")) slide.src = slide.dataset.videoSrc;
+              if (!isActive) slide.removeAttribute("src");
+            }
           });
           dots.forEach((dot, dotIndex) => {
             const isActive = dotIndex === activeIndex;
@@ -191,6 +197,7 @@
         };
 
         const startAutoAdvance = () => {
+          if (!autoAdvance) return;
           stopAutoAdvance();
           intervalId = setInterval(() => showSlide(activeIndex + 1), autoAdvanceMs);
         };

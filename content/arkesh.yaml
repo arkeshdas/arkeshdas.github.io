@@ -20,6 +20,9 @@ featured_video_url: https://www.youtube.com/watch?v=x3bERUBkRR8
 featured_video_start_seconds: 1
 featured_video_captions: true
 featured_video_captions_lang: en
+additional_featured_videos:
+  - title: "TED Talk"
+    url: https://www.youtube.com/watch?v=8b6Tg7yewlE
 
 formspree_endpoint: https://formspree.io/f/mykokyaj
 

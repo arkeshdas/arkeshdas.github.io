@@ -464,6 +464,8 @@ def build(output_dir: str = "dist") -> None:
             student.get("featured_video_captions_lang", "en"),
         )
     validate_student(student)
+    for video in student.get("additional_featured_videos", []):
+        video["embed_url"] = youtube_embed_url(video["url"])
     print(f"[2/6] Loaded student: {student_path.name}  ({student.get('name', '?')})")
 
     # ── 3. Load project files ───────────────────────────────────────────

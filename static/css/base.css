@@ -161,7 +161,8 @@ img {
 }
 
 .headshot-carousel:hover .headshot-arrow,
-.headshot-carousel:focus-within .headshot-arrow {
+.headshot-carousel:focus-within .headshot-arrow,
+[data-video-carousel] .headshot-arrow {
   opacity: 1;
   transform: translateY(-50%) scale(1);
 }
@@ -318,6 +319,7 @@ img {
 }
 
 .featured-video-frame {
+  position: relative;
   width: min(100%, 900px);
   margin: 0 auto;
   aspect-ratio: 16 / 9;
