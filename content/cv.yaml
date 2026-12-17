@@ -51,6 +51,13 @@ timeline:
     description: |
       I visit local schools and read with elementary students.
 
+  - date: "August 2026–present"
+    category: "Research"
+    title: "Skin Reactions to Cancer Immunotherapy"
+    organization: "TriNetX"
+    description: |
+      Built and ran electronic health record cohorts and analyzed skin reactions and measures of clinical severity after immune checkpoint inhibitor treatment. [More on Scholarship](../scholarship/#immunotherapy-skin-reactions).
+
   - date: "2026–27 cohort"
     category: "Education"
     title: "Data Science Scholarly Pathway"
@@ -77,13 +84,6 @@ timeline:
     organization: "University of Toledo"
     description: |
       I completed a four-week program with seminars in biomedical and clinical informatics, epidemiology, gene-expression analysis, and drug repurposing. During the program, I joined the 22q11.2 deletion syndrome research team.
-
-  - date: "2026–present"
-    category: "Research"
-    title: "Skin Reactions to Cancer Immunotherapy"
-    organization: "TriNetX"
-    description: |
-      Built and ran electronic health record cohorts and analyzed skin reactions and measures of clinical severity after immune checkpoint inhibitor treatment. [More on Scholarship](../scholarship/#immunotherapy-skin-reactions).
 
   - date: "August 2024-May 2026"
     category: "Leadership & Mentorship"
