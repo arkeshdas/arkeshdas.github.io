@@ -15,6 +15,23 @@ abstract: |
 
   The central argument is that individual admissions choices can scale into system-level consequences. A one-year delay may feel small for an applicant, but across a national cohort it changes when physicians enter practice and how many physician-years are available to patients over time.
 
+current_research:
+  - id: burn-wound-transcriptomics
+    title: "A Transcriptomic Clock for Burn Wound Age Reveals Slow and Incomplete Resolution in Hypertrophic Scarring"
+    description: "Our team uses RNA sequencing data to model acute burn healing and examine how hypertrophic scars differ from that trajectory. I helped write the abstract, analyzed public GEO data in R, and advised on model training. I’m a coauthor and co-presenter on the abstract accepted for the American Burn Association Annual Meeting in April 2027, and the corresponding author on the manuscript in preparation."
+  - id: drug-repurposing
+    title: "Drug Repurposing in 22q11.2 Deletion Syndrome"
+    description: "I review the evidence for potential drug-repurposing candidates in a study using cortical organoids to investigate schizophrenia-related changes in 22q11.2 deletion syndrome. Yaakov Ishakis presented our group’s work at UToledo’s Medical Student Research Program symposium in 2026."
+  - id: immunotherapy-skin-reactions
+    title: "Skin Reactions to Cancer Immunotherapy | TriNetX"
+    description: "I build and run electronic health record cohorts in TriNetX to study how often skin reactions are recorded after immune checkpoint inhibitor treatment and how clinically significant they are. I analyze measures such as systemic steroid use, emergency visits or hospitalization, and treatment interruption, and test how estimates change with different follow-up windows."
+
+publications:
+  - citation: "Katwala A, Dantuluri S, Das A, Jayee S, Katwala K. Endoscopic ultrasound with water insufflation aids in the diagnosis of a periampullary diverticulum causing a transient distal biliary stricture: a case report. Gastrointestinal Endoscopy, 2026."
+    url: https://doi.org/10.1016/j.gie.2026.09.027
+  - citation: "Das A. Rising Matriculation Age: The Cost of Delay. SPARC, 2026."
+    url: https://doi.org/10.83097/yn4j-hw43
+
 additional_projects:
   - title: "Characterizing Promoters for Terpene Production in Sorghum"
     date: "April 13, 2024"

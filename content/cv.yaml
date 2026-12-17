@@ -3,12 +3,87 @@ title: "Experiences"
 summary: "Stuff I've done"
 
 timeline:
-  - date: "July 2026-May 2030"
+  - date: "Begins January 2027"
+    category: "Research"
+    title: "Incoming Research Team Lead"
+    organization: "Data Science Pathway Elective"
+    description: |
+      **Upcoming.** Selected to lead a student data science research team in the pathway elective.
+
+  - date: "October 2026–present"
+    category: "Leadership & Mentorship"
+    title: "Senior Editorial Decision Coordinator"
+    organization: "Translation: The University of Toledo Journal of Medical Sciences"
+    description: |
+      I oversee the coordinator team, track manuscript deadlines and author follow-ups, and resolve workflow issues. I joined as an Editorial Decision Coordinator in July 2026 and co-authored the coordinator training guide.
+
+  - date: "September 2026–present"
+    category: "Research"
+    title: "Burn Wound Transcriptomics and Hypertrophic Scarring"
+    description: |
+      Analyzed public GEO data in R, advised on model training, and helped write the abstract. Co-presenting at the April 2027 ABA Annual Meeting; corresponding author on the manuscript in preparation. [More on Scholarship](../scholarship/#burn-wound-transcriptomics).
+
+  - date: "September 2026–present"
+    category: "Leadership & Mentorship"
+    title: "College of Medicine and Life Sciences Representative"
+    organization: "Graduate Student Association"
+    description: |
+      I help medical students find funding and navigate conference travel reimbursement, and I’m helping plan UToledo’s annual Midwest Graduate Research Symposium.
+
+  - date: "September 2026–present"
+    category: "Leadership & Mentorship"
+    title: "M1 Representative"
+    organization: "Addiction Medicine Club"
+    description: |
+      I help coordinate and run naloxone (Narcan) distributions at UToledo’s CommunityCare Clinics. I joined the club in August 2026.
+
+  - date: "Fall 2026–present"
+    category: "Leadership & Mentorship"
+    title: "M1 Representative"
+    organization: "AMSA Pre-Med Mentorship Program"
+    description: |
+      Represent first-year medical students in the AMSA Pre-Med Mentorship Program.
+
+  - date: "August 2026–present"
+    category: "Service"
+    title: "Volunteer Reading Mentor"
+    organization: "2nd & 7"
+    description: |
+      I visit local schools and read with elementary students.
+
+  - date: "2026–27 cohort"
+    category: "Education"
+    title: "Data Science Scholarly Pathway"
+    organization: "University of Toledo"
+    description: |
+      Selected for the [Data Science Scholarly Pathway](https://www.utoledo.edu/med/md/curriculum/pathways/data.html).
+
+  - date: "July 2026–present; expected May 2030"
     category: "Education"
     title: "Doctor of Medicine"
     organization: "University of Toledo College of Medicine and Life Sciences"
     description: |
-      M1 admitted through the MedStart program. Participating in the M-Zero Data Science Pre-Matriculation Program before beginning medical school.
+      Admitted through MedStart, UToledo’s early assurance program.
+
+  - date: "July 2026–present"
+    category: "Research"
+    title: "Drug Repurposing in 22q11.2 Deletion Syndrome"
+    description: |
+      Reviewed the evidence for shortlisted drug-repurposing candidates in a cortical organoid study. [More on Scholarship](../scholarship/#drug-repurposing).
+
+  - date: "June–July 2026"
+    category: "Education"
+    title: "M-Zero Data Science Pre-Matriculation Program"
+    organization: "University of Toledo"
+    description: |
+      I completed a four-week program with seminars in biomedical and clinical informatics, epidemiology, gene-expression analysis, and drug repurposing. During the program, I joined the 22q11.2 deletion syndrome research team.
+
+  - date: "2026–present"
+    category: "Research"
+    title: "Skin Reactions to Cancer Immunotherapy"
+    organization: "TriNetX"
+    description: |
+      Built and ran electronic health record cohorts and analyzed skin reactions and measures of clinical severity after immune checkpoint inhibitor treatment. [More on Scholarship](../scholarship/#immunotherapy-skin-reactions).
 
   - date: "August 2024-May 2026"
     category: "Leadership & Mentorship"
